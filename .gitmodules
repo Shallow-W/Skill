@@ -67,3 +67,15 @@
 [submodule "superpowers"]
 	path = superpowers
 	url = https://github.com/obra/superpowers.git
+[submodule "learning-opportunities"]
+	path = learning-opportunities
+	url = https://github.com/DrCatHicks/learning-opportunities.git
+[submodule "taste-skill"]
+	path = taste-skill
+	url = https://github.com/Leonxlnx/taste-skill.git
+[submodule "markitdown"]
+	path = markitdown
+	url = https://github.com/microsoft/markitdown.git
+[submodule "last30days-skill"]
+	path = last30days-skill
+	url = https://github.com/mvanhorn/last30days-skill.git
